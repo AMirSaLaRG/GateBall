@@ -13,31 +13,47 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Welcome.md",
+                "file": "00-Dashboard.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Welcome"
+              "title": "00-Dashboard"
             }
-          }
-        ]
-      },
-      {
-        "id": "ae8c30d19b6914b4",
-        "type": "tabs",
-        "children": [
+          },
           {
-            "id": "58d6efef7e15c091",
+            "id": "03afca2d0d16332f",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "type": "markdown",
+              "state": {
+                "file": "01 - Game Design.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "01 - Game Design"
+            }
+          },
+          {
+            "id": "d876f0275801b1fe",
+            "type": "leaf",
+            "state": {
+              "type": "canvas",
+              "state": {
+                "file": "Untitled.canvas",
+                "viewState": {
+                  "x": 642.6910584206155,
+                  "y": -1743.9330883045748,
+                  "zoom": -1.1966088913367703
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "Untitled"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -201,11 +217,23 @@
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "bases:Create new base": false
+      "bases:Create new base": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "obsidian-kanban:Create new board": false,
+      "templater-obsidian:Templater": false
     }
   },
-  "active": "8a963a0b4e2f1585",
+  "active": "d876f0275801b1fe",
   "lastOpenFiles": [
+    "Main Kanban.md",
+    "Untitled.canvas",
+    "02 - Milestones & Roadmap.md",
+    "01 - Game Design.md",
+    "Drawing 2026-11-18 17.33.49.excalidraw.md",
+    "Tower/Tower_parents.md",
+    "Tower",
+    "00-Dashboard.md",
+    "03 - Dev Log.md",
     "Welcome.md"
   ]
 }
