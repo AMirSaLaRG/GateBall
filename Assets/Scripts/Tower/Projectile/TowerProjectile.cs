@@ -2,12 +2,12 @@ using UnityEngine;
 
 public class TowerProjectile : MonoBehaviour
 {
-    [SerializeField] private float speed = 2.5f;
-    [SerializeField] private float hitDistance = 0.04f;
+    [SerializeField] protected float speed = 2.5f;
+    [SerializeField] protected float hitDistance = 0.04f;
 
-    private Transform _target;
-    private float _damage;
-    private bool _initialized;
+    protected Transform _target;
+    protected float _damage;
+    protected bool _initialized;
 
     public void Initialize(Transform target, float damage, float moveSpeed = -1f)
     {
@@ -18,7 +18,11 @@ public class TowerProjectile : MonoBehaviour
         _initialized = true;
     }
 
-    private void Update()
+    protected virtual void Start()
+    {
+
+    }
+    protected virtual void Update()
     {
         if (!_initialized)
             return;
@@ -35,18 +39,24 @@ public class TowerProjectile : MonoBehaviour
 
         if (toTarget.sqrMagnitude <= hitDistance * hitDistance || toTarget.magnitude <= step)
         {
-            TDEnemy enemy = _target.GetComponentInParent<TDEnemy>();
-            if (enemy != null)
-            {
-                enemy.SetHitSourcePosition(transform.position);
-                enemy.TakeDamage(_damage);
-            }
-
-            Destroy(gameObject);
+            OnImpact();
             return;
         }
 
         transform.position += toTarget.normalized * step;
         transform.forward = toTarget.normalized;
+    }
+
+    protected virtual void OnImpact()
+    {
+        TDEnemy enemy = _target.GetComponentInParent<TDEnemy>();
+        if (enemy != null)
+        {
+            enemy.SetHitSourcePosition(transform.position);
+            enemy.TakeDamage(_damage);
+        }
+
+        Destroy(gameObject);
+        return;
     }
 }

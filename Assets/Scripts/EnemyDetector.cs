@@ -2,7 +2,9 @@ using UnityEngine;
 
 public class EnemyDetector : MonoBehaviour
 {
-    [SerializeField] private TDEnemy enemy;
+    public TDEnemy enemy { private set; get; }
+
+
 
     private void Awake()
     {
