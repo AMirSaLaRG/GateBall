@@ -25516,6 +25516,22 @@ MonoBehaviour:
   changeColorOnActivate: 1
   activeColor: {r: 0.8678745, g: 1, b: 0, a: 1}
   colorPropertyName: _BaseColor
+--- !u!114 &693910842 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4952045491348812564, guid: 38d4a4cb05c3f6d4aa7dba3e8def2ae3, type: 3}
+  m_PrefabInstance: {fileID: 1173974641}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72951d76fb12e0b4cb8329d83bf85435, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WizardTower
+--- !u!4 &693910843 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1050432491356249481, guid: 38d4a4cb05c3f6d4aa7dba3e8def2ae3, type: 3}
+  m_PrefabInstance: {fileID: 1173974641}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &694742794
 GameObject:
   m_ObjectHideFlags: 0
@@ -44719,6 +44735,71 @@ MonoBehaviour:
   changeColorOnActivate: 1
   activeColor: {r: 0.8678745, g: 1, b: 0, a: 1}
   colorPropertyName: _BaseColor
+--- !u!1001 &1173974641
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2043335812}
+    m_Modifications:
+    - target: {fileID: 1050432491356249481, guid: 38d4a4cb05c3f6d4aa7dba3e8def2ae3, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1050432491356249481, guid: 38d4a4cb05c3f6d4aa7dba3e8def2ae3, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1050432491356249481, guid: 38d4a4cb05c3f6d4aa7dba3e8def2ae3, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1050432491356249481, guid: 38d4a4cb05c3f6d4aa7dba3e8def2ae3, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1050432491356249481, guid: 38d4a4cb05c3f6d4aa7dba3e8def2ae3, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1050432491356249481, guid: 38d4a4cb05c3f6d4aa7dba3e8def2ae3, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1050432491356249481, guid: 38d4a4cb05c3f6d4aa7dba3e8def2ae3, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1050432491356249481, guid: 38d4a4cb05c3f6d4aa7dba3e8def2ae3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1050432491356249481, guid: 38d4a4cb05c3f6d4aa7dba3e8def2ae3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1050432491356249481, guid: 38d4a4cb05c3f6d4aa7dba3e8def2ae3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4952045491348812564, guid: 38d4a4cb05c3f6d4aa7dba3e8def2ae3, type: 3}
+      propertyPath: damage
+      value: 100
+      objectReference: {fileID: 0}
+    - target: {fileID: 4952045491348812564, guid: 38d4a4cb05c3f6d4aa7dba3e8def2ae3, type: 3}
+      propertyPath: overrideChainSettings
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5576383791980474777, guid: 38d4a4cb05c3f6d4aa7dba3e8def2ae3, type: 3}
+      propertyPath: m_Name
+      value: WizardTower
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 38d4a4cb05c3f6d4aa7dba3e8def2ae3, type: 3}
 --- !u!1 &1174190778
 GameObject:
   m_ObjectHideFlags: 0
@@ -55001,22 +55082,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1392434205}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
---- !u!114 &1394205513 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 5478767946445225807, guid: 939569936bfa672438c8117de75b0959, type: 3}
-  m_PrefabInstance: {fileID: 1622203955}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d11379728aa75324db3982a8a8f19a51, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::CanonTower
---- !u!4 &1394205514 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 171092181848340391, guid: 939569936bfa672438c8117de75b0959, type: 3}
-  m_PrefabInstance: {fileID: 1622203955}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1395512619
 GameObject:
   m_ObjectHideFlags: 0
@@ -64127,63 +64192,6 @@ MonoBehaviour:
   changeColorOnActivate: 1
   activeColor: {r: 0.8678745, g: 1, b: 0, a: 1}
   colorPropertyName: _BaseColor
---- !u!1001 &1622203955
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 2043335812}
-    m_Modifications:
-    - target: {fileID: 171092181848340391, guid: 939569936bfa672438c8117de75b0959, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 171092181848340391, guid: 939569936bfa672438c8117de75b0959, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 171092181848340391, guid: 939569936bfa672438c8117de75b0959, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 171092181848340391, guid: 939569936bfa672438c8117de75b0959, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 171092181848340391, guid: 939569936bfa672438c8117de75b0959, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 171092181848340391, guid: 939569936bfa672438c8117de75b0959, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 171092181848340391, guid: 939569936bfa672438c8117de75b0959, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 171092181848340391, guid: 939569936bfa672438c8117de75b0959, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 171092181848340391, guid: 939569936bfa672438c8117de75b0959, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 171092181848340391, guid: 939569936bfa672438c8117de75b0959, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1153448987711382326, guid: 939569936bfa672438c8117de75b0959, type: 3}
-      propertyPath: m_Name
-      value: CanonTower
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 939569936bfa672438c8117de75b0959, type: 3}
 --- !u!1 &1623872382
 GameObject:
   m_ObjectHideFlags: 0
@@ -81612,7 +81620,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 1
   m_Children:
-  - {fileID: 1394205514}
+  - {fileID: 693910843}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &2043335813
@@ -81646,9 +81654,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BumperTowerSlot
   towerMountPoint: {fileID: 2043335812}
-  startingTowerPrefab: {fileID: 5478767946445225807, guid: 939569936bfa672438c8117de75b0959, type: 3}
+  startingTowerPrefab: {fileID: 4952045491348812564, guid: 38d4a4cb05c3f6d4aa7dba3e8def2ae3, type: 3}
   buildStartingOnStart: 1
-  _activeTower: {fileID: 1394205513}
+  _activeTower: {fileID: 693910842}
 --- !u!1001 &2045418990
 PrefabInstance:
   m_ObjectHideFlags: 0

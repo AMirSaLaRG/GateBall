@@ -19,7 +19,7 @@ public abstract class Tower : MonoBehaviour
     [SerializeField] protected LayerMask defaultEnemyLayerMask;
     [SerializeField] private int maxScanResults = 24;
 
-    private Collider[] _scanBuffer;
+    protected Collider[] _scanBuffer;
 
     protected GateDetector GateDetector => gateDetector;
 
